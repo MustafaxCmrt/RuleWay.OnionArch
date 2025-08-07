@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "qwRwzXo92qqqbH9Fmro7oyVardXUety6+VP3W0PKXa8=",
+  "Source": "RuleWay.Api",
+  "BasePath": "_content/RuleWay.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

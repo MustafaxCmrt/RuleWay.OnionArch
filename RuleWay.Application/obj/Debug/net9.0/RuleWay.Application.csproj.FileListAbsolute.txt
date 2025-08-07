@@ -1,0 +1,15 @@
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/bin/Debug/net9.0/RuleWay.Application.deps.json
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/bin/Debug/net9.0/RuleWay.Application.dll
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/bin/Debug/net9.0/RuleWay.Application.pdb
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/bin/Debug/net9.0/RuleWay.Domain.dll
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/bin/Debug/net9.0/RuleWay.Domain.pdb
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/obj/Debug/net9.0/RuleWay.Application.csproj.AssemblyReference.cache
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/obj/Debug/net9.0/RuleWay.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/obj/Debug/net9.0/RuleWay.Application.AssemblyInfoInputs.cache
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/obj/Debug/net9.0/RuleWay.Application.AssemblyInfo.cs
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/obj/Debug/net9.0/RuleWay.Application.csproj.CoreCompileInputs.cache
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/obj/Debug/net9.0/RuleWay..6DD2222A.Up2Date
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/obj/Debug/net9.0/RuleWay.Application.dll
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/obj/Debug/net9.0/refint/RuleWay.Application.dll
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/obj/Debug/net9.0/RuleWay.Application.pdb
+/Users/mustafacomert/Desktop/RuleWayOnion/RuleWay/RuleWay.Application/obj/Debug/net9.0/ref/RuleWay.Application.dll
